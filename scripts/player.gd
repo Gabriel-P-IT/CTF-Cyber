@@ -35,7 +35,6 @@ func _physics_process(delta):
 		input_vector = input_vector.normalized() * current_speed
 		$AnimatedSprite2D.play()
 	else:
-		$AnimatedSprite2D.animation = "idle"
 		$AnimatedSprite2D.stop()
 
 	velocity = input_vector
