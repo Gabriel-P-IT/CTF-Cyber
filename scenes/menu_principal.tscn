@@ -1,0 +1,58 @@
+[gd_scene load_steps=4 format=3 uid="uid://dqnivel1ogqnj"]
+
+[ext_resource type="Script" uid="uid://yl4job54bv3f" path="res://scripts/menu_principal.gd" id="1_iep14"]
+[ext_resource type="Texture2D" uid="uid://dbds6rmbifdnl" path="res://art/4c715dd9-a8c2-4db7-8100-85db9761888b.png" id="1_mk4g1"]
+[ext_resource type="FontFile" uid="uid://xjbt20yffeib" path="res://font/Pixeled.ttf" id="2_iep14"]
+
+[node name="MenuPrincipal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_iep14")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_mk4g1")
+
+[node name="Titre" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1019.0
+offset_top = 485.0
+offset_right = 1739.0
+offset_bottom = 709.0
+theme_override_fonts/font = ExtResource("2_iep14")
+theme_override_font_sizes/font_size = 80
+text = "ESCAPE IUT"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 1258.0
+offset_top = 721.0
+offset_right = 1482.0
+offset_bottom = 965.0
+metadata/_edit_group_ = true
+
+[node name="Start" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_iep14")
+theme_override_font_sizes/font_size = 40
+text = "START"
+flat = true
+
+[node name="Quit" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_iep14")
+theme_override_font_sizes/font_size = 40
+text = "QUIT"
+flat = true
+
+[connection signal="button_down" from="VBoxContainer/Start" to="." method="_on_start_button_down"]
+[connection signal="button_down" from="VBoxContainer/Quit" to="." method="_on_quit_button_down"]
