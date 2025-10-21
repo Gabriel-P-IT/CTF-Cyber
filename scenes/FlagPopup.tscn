@@ -1,0 +1,49 @@
+[gd_scene load_steps=2 format=3 uid="uid://bcsqqt4m038ck"]
+
+[ext_resource type="Script" uid="uid://bnrl5agfs8e6n" path="res://scripts/flag_popup.gd" id="1_fwsyt"]
+
+[node name="Window" type="Window"]
+oversampling_override = 1.0
+position = Vector2i(600, 200)
+size = Vector2i(700, 400)
+script = ExtResource("1_fwsyt")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -270.5
+offset_top = -55.5
+offset_right = 270.5
+offset_bottom = 55.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 36
+metadata/_edit_group_ = true
+
+[node name="HintLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="ValidateButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+text = "valider"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="."]
+offset_left = 31.0
+offset_top = 279.0
+offset_right = 353.0
+offset_bottom = 341.0
+
+[connection signal="button_down" from="VBoxContainer/ValidateButton" to="." method="_on_validate_button_button_down"]
+[connection signal="pressed" from="VBoxContainer/ValidateButton" to="." method="_on_validate_button_pressed"]
