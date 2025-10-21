@@ -1,3 +1,13 @@
+
+
+
+A REFAIRE NE FONCTIONNE PAS AVEC LA CONF ACTUELLE
+
+
+
+
+
+
 # **🧙‍♂️ Writeup CTF - La Formule Oubliée du Mage**
 
 **Thème** : Un ancien mage a laissé derrière lui une formule magique permettant de prendre le contrôle d'un serveur de communication arcanique. Votre mission est de retrouver cette formule, l'utiliser pour accéder au sanctuaire intérieur, et récupérer le **Token du Pouvoir** caché dans les profondeurs du système.
@@ -91,8 +101,9 @@ Le **RHOST** est l'adresse IP de votre machine Metasploitable2. Configurez-le av
 ```bash
 set RHOST <IP_METASPLOITABLE>
 ```
-set LHOST 0.0.0.0
 set payload payload/cmd/unix/generic
+set LHOST 0.0.0.0
+
 
 Le port **RPORT** est déjà configuré par défaut sur **6667**, donc pas besoin de le modifier.
 
