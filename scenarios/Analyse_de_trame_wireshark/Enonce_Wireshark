@@ -1,0 +1,20 @@
+Enonce CTF – Le Trône Root au milieu du chaos
+
+Thème :
+Au cœur du royaume numérique, deux magiciens  cherchent à obtenir le pouvoir suprême : devenir root du royaume des serveurs. Armés de leurs sorts informatiques, ils tentent d’exploiter une mystérieuse faille qui permet un accès privilégié au sommet du système.
+
+Objectif :
+Découvrir la conversation cachée entre les deux magiciens via un flux Telnet parmi un océan de trafic réseau sans intérêt, puis comprendre comment ils prévoient de prendre possession du système.
+
+Indices : 
+
+> Le Brouillard du Réseau – Création du Chaos
+Le royaume est bruyant, encombré de paquets aléatoires. Pour masquer leur complot, les magiciens mélangent leur message secret parmi plus de 200 paquets de bruit. Il faut plonger dans cet océan chaotique pour trouver la voix qui compte.
+
+> Le Fil du Destin – Filtrer le Telnet
+Ouvrez la capture dans Wireshark et isolez le protocole Telnet, principal canal des magiciens, avec la barre de recherche situé en haut de wireshark.
+
+Cette commande réduit le flot à un seul protocol, parmis ces paquet, un seul dont la taille intrigue est porteur d’une conversation claire et intrigante.
+
+🔮 Explication Technique – Création de la Capture
+La capture contient un paquet Telnet unique parmi environ 200 paquets de bruit générés aléatoirement. Ce setup simule un environnement réaliste où il faut savoir extraire le message significatif d’un large flot de données. Le filtre Wireshark [tcp.port == 23](pplx://action/translate) est la clé pour localiser la conversation qui révèle le plan secret des magiciens.
