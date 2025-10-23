@@ -1,13 +1,13 @@
 Writeup CTF – Le Port Secret du Roi Sombre
 Thème :
-Au cœur du royaume numérique, un ancien roi a caché une porte de l’ombre permettant un accès direct au trône du système.
+Au cœur du royaume numérique (attackme), un ancien roi a caché une porte de l’ombre permettant un accès direct au trône du système.
 Cette porte, oubliée des gardiens, attend encore que quelqu’un prononce l’incantation permettant de redevenir root, le maître absolu du royaume des processus.
 
 Objectif :
 Accéder à la session root grâce à une porte cachée sur le port 1524, puis récupérer le Token de Système, stocké dans le fichier /root/flag.txt.
 
 Étape 1 : Le Cristal de Vision – Découverte du Port
-Avant d’invoquer la magie, il faut observer les flux du réseau et identifier les portes ouvertes du royaume distant.
+Avant d’invoquer la magie, il faut observer les flux du réseau et identifier les portes ouvertes du royaume distant (attackme).
 
 Utilisez Nmap en mode complet pour scruter la cible :
 
