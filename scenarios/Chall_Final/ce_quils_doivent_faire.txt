@@ -1,3 +1,6 @@
+### METTRE UN SHELL EN ROOT ###
+
+
 Ce que les Participants Doivent Faire
 Étape 1 : Choisir le bon câble (Indice #1)
 Câble droit : Pour relier PC → Switch → PC
