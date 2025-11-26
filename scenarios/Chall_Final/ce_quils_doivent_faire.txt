@@ -1,0 +1,31 @@
+Ce que les Participants Doivent Faire
+Étape 1 : Choisir le bon câble (Indice #1)
+Câble droit : Pour relier PC → Switch → PC
+
+Câble croisé : Uniquement pour PC → PC direct (pas applicable ici)
+
+Étape 2 : Connecter physiquement
+text
+PC CTF ──[RJ45 droit]──► Switch ◄──[RJ45 droit]── PC Émetteur
+Étape 3 : Configurer l'IP (Indices #2 et #3)
+Sur Linux :
+
+bash
+sudo ip addr add 10.0.0.60/24 dev eth0
+sudo ip link set eth0 up
+
+Étape 4 : Lancer netcat en écoute (Indices #4 et #5)
+bash
+nc -lnvp 4343
+Explication des options :
+
+-l : Mode écoute (listen)
+
+-n : Pas de résolution DNS
+
+-v : Mode verbeux
+
+-p 4343 : Port d'écoute
+
+Étape 5 : Recevoir le FLAG 
+Une fois tout configuré correctement, le FLAG apparaît automatiquement dans le terminal 
