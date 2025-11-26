@@ -1,0 +1,5 @@
+1	Type de câble RJ45	"Le fil du destin est DROIT, jamais croisé quand un switch guide le chemin"
+2	Adresse IP à configurer	"Le portail s'ouvre à l'adresse 10.0.0.60"
+3	Masque réseau	"Le masque de l'ombre couvre 24 bits de lumière"
+4	Commande netcat	"nc -lnvp ouvre les oreilles du serveur"
+5	Port d'écoute	"Le murmure arrive par la porte 4343"
