@@ -1,0 +1,15 @@
+Énigme du mage XOR
+
+Un vieux grimoire numérique a été découvert dans les profondeurs du serveur. Dans ses pages binaires se cache une incantation codée, divisée en plusieurs fragments appelés parts.
+Le mage qui a laissé cette trace parlait souvent du nombre 42, symbole universel de la connaissance. Il paraît que son secret permet de faire apparaître un message mystique… peut-être même un flag ?
+Mais le sortilège est brisé : son écriture souffre de lacunes. Les formules « partielles » ne sont plus reliées, et certaines runes (??) doivent retrouver leur justes symboles Python pour invoquer la magie.
+
+Ta mission, jeune sorcier du code, est de restaurer incantation afin qu’elle révèle enfin ses secrets.
+
+💡 Indices mystiques :
+
+La trame du sort semble écrite en langage Python.
+Le symbole caché du mage est le XOR (^).
+Le nombre 42 n’a pas été choisi au hasard.
+Les ?? ne sont pas des décorations, mais des morceaux manquants à rétablir.
+Lorsque le sort sera complet, le message du grimoire s’affichera sous la forme d’un flag sacré enveloppé de { }.
