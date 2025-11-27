@@ -1,0 +1,21 @@
+Dans un royaume numérique, les magiciens ont utilisé un vieux sortilège pour dissimuler un message secret au cœur d’une image.  Il faut réussir à percer la magie pour révéler ce message caché.
+
+Objectif :
+Extraire le message caché dans une image à l’aide de l’outil Steghide.
+
+Indices :
+ > Le Sortilège steghide est un outil simple et puissant qui permet d’incruster des fichiers secrets dans des images. Ici, le secret est dissimulé dans une image JPEG ou BMP. Pour découvrir le message, il faut utiliser la bonne incantation (commande) et le mot magique (passphrase).
+
+La Clé est la 'magie'
+
+🔮 Guide Technique – Extraction du secret avec Steghide
+Ouvrez un terminal dans le dossier où se trouve l’image contenant le secret.
+
+Tapez la commande suivante pour extraire le fichier caché :
+
+steghide extract -sf RT_Steg.jpg 
+-sf : spécifie le fichier image contenant le message caché.
+
+Si la commande réussit, un fichier sera extrait. Affichez-le avec :
+
+cat secret.txt

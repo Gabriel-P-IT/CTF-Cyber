@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://c2ffj33cw5v6q"]
+
+[ext_resource type="Script" uid="uid://b2gpj0ojvqrkg" path="res://scripts/pc_interact_area.gd" id="1_x0048"]
+[ext_resource type="FontFile" uid="uid://xjbt20yffeib" path="res://font/Pixeled.ttf" id="2_qoypd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ib7t"]
+size = Vector2(222, 129.5)
+
+[node name="PcInteract" type="Area2D"]
+script = ExtResource("1_x0048")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(112, 63.25)
+shape = SubResource("RectangleShape2D_2ib7t")
+
+[node name="InteractionHint" type="Label" parent="."]
+offset_left = -24.0
+offset_top = -93.0
+offset_right = 243.0
+offset_bottom = -60.0
+theme_override_fonts/font = ExtResource("2_qoypd")
+theme_override_font_sizes/font_size = 11
+text = "Appuyez sur E pour interagir"
