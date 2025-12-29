@@ -1,7 +1,7 @@
 extends Area2D
 
 @export_category("Configuration Cadenas")
-@export var flag: String = "IUT{cadenas_challenge}"
+@export var flag: String = "IUT{L0ck_Btw}"
 @export var has_challenge: bool = true
 
 @export_group("Visuels")
