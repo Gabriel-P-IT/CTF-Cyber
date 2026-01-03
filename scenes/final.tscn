@@ -1,8 +1,8 @@
 [gd_scene load_steps=23 format=3 uid="uid://24l7ei4b17s8"]
 
-[ext_resource type="Script" uid="uid://ceq1pvo2530vi" path="res://scripts/final.gd" id="1_op64y"]
 [ext_resource type="PackedScene" uid="uid://cuf43n2gs0soc" path="res://scenes/player.tscn" id="1_qkvop"]
 [ext_resource type="Texture2D" uid="uid://b7qspo5kbkhl2" path="res://art/final_map.png" id="2_op64y"]
+[ext_resource type="PackedScene" uid="uid://chjc4yqw4j0m8" path="res://scenes/PC_Finale_Interact.tscn" id="3_op64y"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gh6hq"]
 texture = ExtResource("2_op64y")
@@ -6203,10 +6203,9 @@ size = Vector2(145, 93)
 radius = 43.104523
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1wbyy"]
-size = Vector2(252.75, 167.25)
+size = Vector2(255, 122)
 
-[node name="Node2D" type="Node2D"]
-script = ExtResource("1_op64y")
+[node name="Final" type="Node2D"]
 
 [node name="TileMap" type="TileMap" parent="."]
 tile_set = SubResource("TileSet_y0die")
@@ -6284,10 +6283,24 @@ shape = SubResource("RectangleShape2D_msjty")
 position = Vector2(467, 410)
 shape = SubResource("CircleShape2D_1wbyy")
 
-[node name="CollisionShape2D17" type="CollisionShape2D" parent="DelimitaionMap"]
-position = Vector2(701.625, 378.625)
-shape = SubResource("RectangleShape2D_1wbyy")
-
 [node name="Player" parent="DelimitaionMap" instance=ExtResource("1_qkvop")]
 position = Vector2(746.00006, 840)
 scale = Vector2(4.5, 4.5)
+
+[node name="SB_PCFinale" type="StaticBody2D" parent="."]
+
+[node name="CS_PCFinale" type="CollisionShape2D" parent="SB_PCFinale"]
+position = Vector2(696, 351)
+shape = SubResource("RectangleShape2D_1wbyy")
+
+[node name="PcFinaleInteract" parent="SB_PCFinale" instance=ExtResource("3_op64y")]
+position = Vector2(597, 319)
+
+[node name="Fade" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="Fade"]
+offset_left = -28.0
+offset_top = -34.0
+offset_right = 1921.0
+offset_bottom = 1090.0
+color = Color(0, 0, 0, 1)

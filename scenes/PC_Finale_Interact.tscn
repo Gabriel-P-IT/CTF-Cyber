@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://chjc4yqw4j0m8"]
+
+[ext_resource type="Script" uid="uid://b6xky7u2tgya3" path="res://scripts/pc_finale_interact_area.gd" id="1_u1gxe"]
+[ext_resource type="FontFile" uid="uid://xjbt20yffeib" path="res://font/Pixeled.ttf" id="1_vevgt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u1gxe"]
+size = Vector2(225, 140)
+
+[node name="PcFinaleInteract" type="Area2D"]
+script = ExtResource("1_u1gxe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(102.5, 60)
+shape = SubResource("RectangleShape2D_u1gxe")
+
+[node name="InteractionHint" type="Label" parent="."]
+offset_left = -33.0
+offset_top = -64.0
+offset_right = 234.0
+offset_bottom = -31.0
+theme_override_fonts/font = ExtResource("1_vevgt")
+theme_override_font_sizes/font_size = 11
+text = "Appuyez sur E pour interagir"

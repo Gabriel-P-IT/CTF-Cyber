@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://c4lgmautcep2e"]
+
+[ext_resource type="Script" uid="uid://lyyqbx3fgbqv" path="res://scripts/end.gd" id="1_3d26k"]
+[ext_resource type="Texture2D" uid="uid://cokuswu2jkoye" path="res://art/screen_de_fin.png" id="1_mwn6m"]
+[ext_resource type="PackedScene" uid="uid://bpym6koid1x0a" path="res://scenes/text_box.tscn" id="3_p7m4f"]
+
+[node name="End" type="Node2D"]
+script = ExtResource("1_3d26k")
+
+[node name="ScreenDeFin" type="Sprite2D" parent="."]
+position = Vector2(958, 541)
+texture = ExtResource("1_mwn6m")
+
+[node name="TextBox" parent="." instance=ExtResource("3_p7m4f")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(961, 540)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 1921.0
+offset_bottom = 1080.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
