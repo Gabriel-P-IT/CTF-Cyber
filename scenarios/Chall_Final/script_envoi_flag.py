@@ -6,7 +6,7 @@ import time
 
 TARGET_IP = "10.0.0.60"
 TARGET_PORT = 4343
-FLAG = "CTF{1Ut_N4ncy_Brabois}"
+FLAG = "IUT{1Ut_N4ncy_Brabois}"
 
 message = f"""
 ==========================================
