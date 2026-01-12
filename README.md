@@ -1,6 +1,6 @@
 # EscapeIUT-CTF
 
-EscapeIUT-CTF est un escape game hybride mêlant défis cybersécurité physiques et jeu 2D Godot. Réalisé pour les JPO IUT, il initie lycéens et étudiants aux fondamentaux CTF dans un univers "royaume magique".
+EscapeIUT-CTF est un escape game hybride mêlant défis cybersécurité physiques et jeu 2D Godot. Réalisé pour les JPO IUT Brabois R&T 2026, il initie lycéens et étudiants aux fondamentaux CTF dans un univers "royaume magique".
 
 Objectif : Résoudre les 6 challenges (Wireshark, Metasploitable, Stégano, Python, Crochetage, Réseau) et valider les tokens dans le jeu Godot pour progression narrative. Crochetage obligatoire pour salle finale.
 
@@ -18,7 +18,7 @@ Objectif : Résoudre les 6 challenges (Wireshark, Metasploitable, Stégano, Pyth
 ```
 - Godot Engine 4.x (jeu 2D)
 - VirtualBox / VMware (VMs CTF)
-- Serrure entraînement + boîte 3D (crochetage)
+- Serrure entraînement + boîte 3D (crochetage) + outils de crochetage
 - Câbles RJ45 droit et croisé (challenge final)
 ```
 
@@ -54,21 +54,6 @@ Final : Câble RJ45 droit + config 10.0.0.60/24
 4. Valider dans Godot → progression narrative
 5. Crochetage obligatoire → salle finale
 6. Challenge réseau final → flag ultime 
-
-
-## 🛠️ Scripts inclus
-
-```bash
-# challenges/run_all.sh     # Lance tous challenges
-# challenges/wireshark/run.sh  # PCAP + Wireshark
-# final_reseau/send_flag.py   # Émetteur flag auto
-```
-
-## 📖 Lore & Énoncés
-Tous challenges intégrés dans univers "royaume magique" :
-- Magiciens complotant (Wireshark Telnet)
-- Roi Sombre backdoor (Metasploitable)
-- Sortilèges cachés (Stégano)
 
 
 ## 🚀 Déployé JPO IUT Brabois R&T 2026
