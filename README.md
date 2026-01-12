@@ -1,20 +1,20 @@
 # EscapeIUT-CTF
 
-**EscapeIUT-CTF** est un escape game hybride mêlant **défis cybersécurité physiques** et **jeu 2D Godot**. Réalisé pour les **JPO IUT**, il initie lycéens et étudiants aux fondamentaux CTF dans un univers "royaume magique".
+EscapeIUT-CTF est un escape game hybride mêlant défis cybersécurité physiques et jeu 2D Godot. Réalisé pour les JPO IUT, il initie lycéens et étudiants aux fondamentaux CTF dans un univers "royaume magique".
 
-**Objectif** : Résoudre les 6 challenges (Wireshark, Metasploitable, Stégano, Python, Crochetage, Réseau) et valider les tokens dans le jeu Godot pour progression narrative. **Crochetage obligatoire** pour salle finale.
+Objectif : Résoudre les 6 challenges (Wireshark, Metasploitable, Stégano, Python, Crochetage, Réseau) et valider les tokens dans le jeu Godot pour progression narrative. Crochetage obligatoire pour salle finale.
 
 ## ⚡ Fonctionnalités
 
-- **6 challenges CTF** : Wireshark, exploitation, stéganographie, debug Python, crochetage, netcat
-- **Univers immersif** : lore "magiciens du royaume"
-- **Hybride physique/virtuel** : tokens IRL → validation Godot
-- **Plug & play JPO** : VMs snapshots, challenges autonomes
-- **Tous niveaux** : indices détaillés, difficulté progressive
+- 6 challenges CTF : Wireshark, exploitation, stéganographie, debug Python, crochetage, netcat
+- Univers immersif : lore "magiciens du royaume"
+- Hybride physique/virtuel : tokens IRL → validation Godot
+- Plug & play JPO : VMs snapshots, challenges autonomes
+- Tous niveaux : indices détaillés, difficulté progressive
 
 ## 💻 Installation / Lancement
 
-### **Prérequis**
+### Prérequis
 ```
 - Godot Engine 4.x (jeu 2D)
 - VirtualBox / VMware (VMs CTF)
@@ -22,14 +22,14 @@
 - Câbles RJ45 droit et croisé (challenge final)
 ```
 
-### ** Jeu Godot**
+###  Jeu Godot
 ```bash
-git clone https://github.com/[ton-user]/EscapeIUT-CTF.git
+git clone https://github.com/[lien a mettre pour notrre git]/EscapeIUT-CTF.git
 cd EscapeIUT-CTF/godot/
 godot --path .
 ```
 
-### ** VMs & Challenges**
+###  VMs & Challenges
 ```
 📁 challenges/
 ├── wireshark/          # capture_magiciens_root.pcap
@@ -40,7 +40,7 @@ godot --path .
 └── final_reseau/      # send_flag.py + 5_indices.pdf
 ```
 
-### ** Challenges physiques**
+###  Challenges physiques
 ```
 Crochetage : Imprimer boîte_3D.stl (PET recommandé)
 Final : Câble RJ45 droit + config 10.0.0.60/24
@@ -48,12 +48,12 @@ Final : Câble RJ45 droit + config 10.0.0.60/24
 
 ## 🎮 Comment jouer
 
-1. **Lancer jeu Godot** → explorer salle virtuelle
-2. **Choisir challenge libre** (5/6 accessibles)
-3. **Résoudre IRL** → récupérer **token unique**
-4. **Valider dans Godot** → progression narrative
-5. **Crochetage obligatoire** → salle finale
-6. **Challenge réseau final** → flag ultime `IUT{1Ut_N4ncy_Brabois}`
+1. Lancer jeu Godot → explorer salle virtuelle
+2. Choisir challenge libre (5/6 accessibles)
+3. Résoudre IRL → récupérer token unique
+4. Valider dans Godot → progression narrative
+5. Crochetage obligatoire → salle finale
+6. Challenge réseau final → flag ultime 
 
 
 ## 🛠️ Scripts inclus
@@ -65,16 +65,16 @@ Final : Câble RJ45 droit + config 10.0.0.60/24
 ```
 
 ## 📖 Lore & Énoncés
-Tous challenges intégrés dans univers **"royaume magique"** :
+Tous challenges intégrés dans univers "royaume magique" :
 - Magiciens complotant (Wireshark Telnet)
 - Roi Sombre backdoor (Metasploitable)
 - Sortilèges cachés (Stégano)
 
 
 ## 🚀 Déployé JPO IUT Brabois R&T 2026
-**Prêt pour 20+ joueurs simultanés**, 45-60 min par session.
+Prêt pour 20+ joueurs simultanés, 45-60 min par session.
 
-***
+*
 
-**⭐ Star ce repo si tu as aimé !**  
-**Contribuez** : nouveaux challenges, assets Godot, traductions.
+⭐ Star ce repo si tu as aimé !  
+Contribuez : nouveaux challenges, assets Godot, traductions.
