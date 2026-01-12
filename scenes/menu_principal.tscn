@@ -34,21 +34,34 @@ scale = Vector2(0.2, 0.2)
 texture = ExtResource("3_qcl6i")
 
 [node name="Titre" type="Label" parent="."]
-layout_mode = 0
-offset_left = 604.0
-offset_top = 480.0
-offset_right = 1324.0
-offset_bottom = 704.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -360.0
+offset_top = -306.0
+offset_right = 360.0
+offset_bottom = -82.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_iep14")
 theme_override_font_sizes/font_size = 80
 text = "ESCAPE IUT"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
-layout_mode = 0
-offset_left = 852.0
-offset_top = 733.0
-offset_right = 1076.0
-offset_bottom = 977.0
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -112.0
+offset_top = 513.0
+offset_right = 112.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 2
 metadata/_edit_group_ = true
 
 [node name="Start" type="Button" parent="VBoxContainer"]
@@ -72,6 +85,25 @@ text = "Nombre de joueur :"
 [node name="PlayerSelector" type="OptionButton" parent="VBoxContainer"]
 layout_mode = 2
 
+[node name="CompetencesLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Compétences"
+
+[node name="Competences" type="ItemList" parent="VBoxContainer"]
+layout_mode = 2
+select_mode = 1
+auto_height = true
+item_count = 5
+item_0/text = "Random"
+item_1/text = "Wireshark"
+item_1/selectable = false
+item_2/text = "Python"
+item_2/selectable = false
+item_3/text = "Steganographie"
+item_3/selectable = false
+item_4/text = "Hacking"
+item_4/selectable = false
+
 [node name="TextureRect2" type="TextureRect" parent="."]
 clip_contents = true
 layout_mode = 0
@@ -84,3 +116,4 @@ texture = ExtResource("5_nxt0m")
 
 [connection signal="button_down" from="VBoxContainer/Start" to="." method="_on_start_button_down"]
 [connection signal="button_down" from="VBoxContainer/Quit" to="." method="_on_quit_button_down"]
+[connection signal="item_selected" from="VBoxContainer/PlayerSelector" to="." method="_on_player_selector_item_selected"]

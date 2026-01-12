@@ -5,6 +5,8 @@ var selected_challenges: Array = []
 var challenges_completed: int = 0
 var cadena_ref = null
 var selected_player_count: int = 1
+var competences_selected: Array = []
+
 
 func _ready():
 	pc_list.clear()
